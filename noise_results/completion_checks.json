@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "rows": 120,
+  "expected_rows": 120,
+  "all_selected_fixed_points_converged": true,
+  "max_relative_noise_norm_deviation": 2.220446049250313e-16,
+  "max_relative_parseval_deviation": 2.220446049250313e-16,
+  "failed_candidate_count": 0,
+  "boundary_selection_count": 0
+}

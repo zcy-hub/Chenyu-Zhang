@@ -1,0 +1,16 @@
+{
+  "status": "exploratory addendum after broad pilot",
+  "broad_original_results": "rate_raw.csv",
+  "relative_noise_levels": [
+    1e-06,
+    1e-07,
+    1e-08,
+    1e-09,
+    1e-10,
+    1e-11
+  ],
+  "repetitions": 20,
+  "rho": 0.0001,
+  "parameters": "mu=eta=(delta_absolute/E)^(2/3); p=4; exact finite-sine source bound E",
+  "interpretation": "finite-grid observed slopes are not a proof of a continuous convergence rate"
+}

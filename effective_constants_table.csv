@@ -1,4 +1,4 @@
-alpha,example,amplitude,K_alpha_upper,contraction_upper,C23_upper,theta_upper,certified
+﻿alpha,example,amplitude,K_alpha_upper,contraction_upper,C23_upper,theta_upper,certified
 0.2,1,0.00001,0.0000324760,0.0171359,4.01558,0.0250220,True
 0.2,1,0.0001,0.000324760,0.171359,4.15784,0.259084,True
 0.2,1,0.001,0.00324760,1.71359,4.73111,2.94806,False

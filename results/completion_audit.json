@@ -1,0 +1,16 @@
+{
+  "main_rows": 2160,
+  "main_per_method": {
+    "component": 720,
+    "ignore_nonlinearity": 720,
+    "spectral_cutoff": 720
+  },
+  "groups_have_20_realizations": true,
+  "all_selected_fixed_points_converged": true,
+  "max_iterations": 4,
+  "all_error_and_residual_values_finite": true,
+  "component_grid_boundary_count": 0,
+  "joint_comparison_rows": 240,
+  "rate_rows": 240,
+  "exploratory_rate_rows": 240
+}

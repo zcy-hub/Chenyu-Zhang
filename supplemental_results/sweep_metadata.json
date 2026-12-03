@@ -1,0 +1,242 @@
+{
+  "configuration": {
+    "L": 6.283185307179586,
+    "T": 1.0,
+    "t0": 0.5,
+    "r": 1.5,
+    "Nx": 1001,
+    "Nmodes": 100,
+    "Nt": 80,
+    "inverse_tol": 1e-09,
+    "inverse_maxiter": 60
+  },
+  "fine_grid": {
+    "Nx": 4001,
+    "Nmodes": 400,
+    "Nt": 640
+  },
+  "repetitions": 20,
+  "seed_formula": "20261203 + int(alpha*100)*10000 + rep",
+  "parameter_rule": "beta=(delta/E)^(2/3), E from exact finite-sine p=4 norm",
+  "paired_directions": true,
+  "settings": [
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 0.0,
+      "forward": {
+        "seconds": 0.34469340019859374,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 0.0001,
+      "forward": {
+        "seconds": 0.3547526001930237,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 0.01,
+      "forward": {
+        "seconds": 0.320417300099507,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 0.1,
+      "forward": {
+        "seconds": 0.32038969988934696,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 0.5,
+      "forward": {
+        "seconds": 0.32124459999613464,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 1.0,
+      "forward": {
+        "seconds": 0.317914699902758,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.2,
+      "rho": 2.0,
+      "forward": {
+        "seconds": 0.32244380004704,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.2,
+      "t0": 0.1,
+      "forward": {
+        "seconds": 0.3236246001906693,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.2,
+      "t0": 0.25,
+      "forward": {
+        "seconds": 0.3187135001644492,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.2,
+      "t0": 0.5,
+      "forward": {
+        "seconds": 0.3339004998560995,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.2,
+      "t0": 0.75,
+      "forward": {
+        "seconds": 0.3309076998848468,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.2,
+      "t0": 0.9,
+      "forward": {
+        "seconds": 0.3184555999469012,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 0.0,
+      "forward": {
+        "seconds": 0.3197518999222666,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 0.0001,
+      "forward": {
+        "seconds": 0.32293309993110597,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 0.01,
+      "forward": {
+        "seconds": 0.30757510010153055,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 0.1,
+      "forward": {
+        "seconds": 0.30664369999431074,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 0.5,
+      "forward": {
+        "seconds": 0.325749599840492,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 1.0,
+      "forward": {
+        "seconds": 0.36941579985432327,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "rho",
+      "alpha": 0.8,
+      "rho": 2.0,
+      "forward": {
+        "seconds": 0.3608115999959409,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.8,
+      "t0": 0.1,
+      "forward": {
+        "seconds": 0.39684739988297224,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.8,
+      "t0": 0.25,
+      "forward": {
+        "seconds": 0.38931789994239807,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.8,
+      "t0": 0.5,
+      "forward": {
+        "seconds": 0.3421386000700295,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.8,
+      "t0": 0.75,
+      "forward": {
+        "seconds": 0.34085140004754066,
+        "scheme": "causal left product integration"
+      }
+    },
+    {
+      "study": "time_ratio",
+      "alpha": 0.8,
+      "t0": 0.9,
+      "forward": {
+        "seconds": 0.34570989990606904,
+        "scheme": "causal left product integration"
+      }
+    }
+  ],
+  "seconds": 16.468318399973214,
+  "python": "3.12.7"
+}

@@ -1,0 +1,13 @@
+{
+  "alpha": 0.2,
+  "example": 2,
+  "rho": 0.01,
+  "fine_modes": 400,
+  "fine_Nx": 4001,
+  "fine_Nt": 640,
+  "refinement_Nt": 1280,
+  "g_relative_difference": 1.512590033994228e-07,
+  "h_relative_difference": 7.440584486743396e-08,
+  "forward_seconds": 0.3055323997978121,
+  "refinement_seconds": 1.2779353000223637
+}

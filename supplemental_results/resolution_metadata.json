@@ -1,0 +1,24 @@
+{
+  "grids": [
+    {
+      "Nx": 1001,
+      "Nmodes": 100,
+      "Nt": 80
+    },
+    {
+      "Nx": 4001,
+      "Nmodes": 400,
+      "Nt": 640
+    },
+    {
+      "Nx": 8001,
+      "Nmodes": 800,
+      "Nt": 1280
+    }
+  ],
+  "control_epsilon": 0.005,
+  "repetitions": 20,
+  "paired_with": "results/main_all_raw.csv, component, epsilon=.005",
+  "purpose": "distinguish a same-discretization control from independent forward data",
+  "not_a_rigorous_error_bound": true
+}

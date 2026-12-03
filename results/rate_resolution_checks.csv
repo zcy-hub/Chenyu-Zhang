@@ -1,0 +1,5 @@
+alpha,rho,observation,fine_modes,fine_Nt,fine_Nx,superfine_modes,superfine_Nt,superfine_Nx,absolute_difference,relative_difference,interpretation
+0.2,0.0001,g,400,640,4001,800,1280,8001,1.3691170191468729e-09,2.888709261069363e-09,"refinement difference, not a rigorous discretization-error upper bound"
+0.2,0.0001,h,400,640,4001,800,1280,8001,6.274036247684693e-10,1.450576020982581e-09,"refinement difference, not a rigorous discretization-error upper bound"
+0.8,0.0001,g,400,640,4001,800,1280,8001,5.508739355527918e-09,1.3238140448647563e-08,"refinement difference, not a rigorous discretization-error upper bound"
+0.8,0.0001,h,400,640,4001,800,1280,8001,1.7395070451551136e-09,6.865918627671236e-09,"refinement difference, not a rigorous discretization-error upper bound"
