@@ -1,0 +1,45 @@
+{
+  "pilot": [
+    {
+      "alpha": 0.2,
+      "seed": 20471202,
+      "epsilon": 0.001,
+      "rho": 0.01,
+      "t0": 0.5,
+      "beta": 3.981071705534978e-06,
+      "score": 0.22361331700384826,
+      "rule": "original combined-equation heuristic, tau=1.2",
+      "grid": "10^(-12+.1*j), j=0..100"
+    },
+    {
+      "alpha": 0.8,
+      "seed": 21071202,
+      "epsilon": 0.001,
+      "rho": 0.01,
+      "t0": 0.5,
+      "beta": 1.2589254117941688e-05,
+      "score": 0.15014491156369802,
+      "rule": "original combined-equation heuristic, tau=1.2",
+      "grid": "10^(-12+.1*j), j=0..100"
+    }
+  ],
+  "fine_grid": {
+    "Nx": 4001,
+    "Nmodes": 400,
+    "Nt": 640
+  },
+  "inverse_grid": {
+    "L": 6.283185307179586,
+    "T": 1.0,
+    "t0": 0.5,
+    "r": 1.5,
+    "Nx": 1001,
+    "Nmodes": 100,
+    "Nt": 80,
+    "inverse_tol": 1e-09,
+    "inverse_maxiter": 60
+  },
+  "repetitions": 20,
+  "paired_directions": true,
+  "interpretation": "conditional variability at a pilot-selected fixed beta; no error oracle"
+}
