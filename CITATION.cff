@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the numerical files used. A persistent archive DOI is pending."
+type: software
+title: "Reproducibility code for simultaneous initial-value and spatial-source reconstruction in a nonlinear time-fractional advection-dispersion equation"
+authors:
+  - family-names: Zhang
+    given-names: Chenyu
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/zcy-hub/Chenyu-Zhang"
+url: "https://github.com/zcy-hub/Chenyu-Zhang"
+abstract: "Spectral solvers, independently generated data, replicated numerical reconstructions, prescribed a priori choices, heuristic residual searches, and controlled revision experiments. Numerical datasets and figures are separately licensed CC BY 4.0."
+keywords:
+  - inverse problems
+  - time-fractional equations
+  - Tikhonov regularization
+  - reproducible numerical experiments
+  - simultaneous reconstruction
+references:
+  - type: article
+    authors:
+      - family-names: Garrappa
+        given-names: Roberto
+    title: "Numerical evaluation of two and three parameter Mittag-Leffler functions"
+    journal: "SIAM Journal on Numerical Analysis"
+    volume: 53
+    year: 2015
+    start: 1350
+    end: 1369
+    doi: 10.1137/140971191

@@ -106,4 +106,3 @@ The package documents new revision runs and does not retroactively certify the o
 ## Package boundaries
 
 The explicit package allowlist excludes manuscript and reviewer snapshots, machine/account identifiers, local absolute paths, MathWorks state, MATLAB preferences, private-key files, caches and unlicensed vendor MATLAB code. Dependencies and research articles are not redistributed. `package_manifest.json` contains a file inventory, sizes, SHA-256 digests, and the packaging scan outcome; it is not a DOI or a numerical proof.
-

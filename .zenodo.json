@@ -1,0 +1,27 @@
+{
+  "title": "Reproducibility code for simultaneous initial-value and spatial-source reconstruction in a nonlinear time-fractional advection-dispersion equation",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Zhang, Chenyu"
+    }
+  ],
+  "version": "0.1.0",
+  "access_right": "open",
+  "license": "mit",
+  "description": "Completed revision-experiment snapshot. Source code and software documentation are MIT licensed. Numerical data, saved records, tables and figures are separately CC BY 4.0; see DATA_LICENSE.md. No archive DOI has yet been assigned.",
+  "keywords": [
+    "inverse problems",
+    "time-fractional equations",
+    "Tikhonov regularization",
+    "reproducible experiments"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zcy-hub/Chenyu-Zhang",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Source code: MIT. Numerical data and figures: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/legalcode.en. Attribute Chenyu Zhang and identify version and files used."
+}

@@ -1,0 +1,490 @@
+{
+  "method": "Outward-rounded 55-digit Decimal interval arithmetic with an analytic global finite-sum lower bound; not a finite-mode certificate.",
+  "geometry": {
+    "L": "2*pi",
+    "lambda1": ".25",
+    "r": "1.5",
+    "q1": "2.5",
+    "t0": ".5",
+    "T": "1"
+  },
+  "partition": {
+    "cells": 8192,
+    "formula": "s_j=10^(-10+12*j/J), j=0,...,J; ignored C10 tails are positive."
+  },
+  "gamma_fraction_enclosures": {
+    "0.2": [
+      "4.589295601878659690446911997010314733046335292108922356",
+      "4.592392518493924888677666615911938328687971377183195141"
+    ],
+    "0.8": [
+      "1.162660380662743231867365261466872447705666466831960225",
+      "1.165801872393439011250088320771451282563012691463956048"
+    ],
+    "0.4": [
+      "2.216663878256741435975429147476313300212567704532863503",
+      "2.219656555136115004513045964319262113756254583169491576"
+    ],
+    "0.6": [
+      "1.487686383624830233408942130489857698986084645065449193",
+      "1.490700147041556799100300078851106800438492008879271019"
+    ]
+  },
+  "constants": [
+    {
+      "alpha": "0.2",
+      "C1": 1,
+      "C2_gamma_interval": [
+        "1.162660380662743231867365261466872447705666466831960225",
+        "1.165801872393439011250088320771451282563012691463956048"
+      ],
+      "gamma_alpha_interval": [
+        "4.589295601878659690446911997010314733046335292108922356",
+        "4.592392518493924888677666615911938328687971377183195141"
+      ],
+      "C3_upper": "0.2914742514581878201149921322599283998569548564227126143",
+      "C5_upper": "1.148698354997035006798626946777927589443850889097797507",
+      "C7": 1,
+      "C10_finite_sum_lower": "0.006980316757362576977789095290749973782125324876615047405",
+      "C10_certificate_used": "0.00698",
+      "C17_upper": "164.5699648992886829224393906558635514962537090397990699",
+      "C20_upper": "47.96790733152041276120036483292873949081960043078131616",
+      "C21_upper": "527.6469806467245403732040131622161343990156047385944779",
+      "C22": 4,
+      "all_scalar_G_lipschitz_1_amplitude_threshold": "0.0002276305151412933284489247735913469705693046307715121658",
+      "examples": [
+        {
+          "example": 1,
+          "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+          "certified_amplitude_threshold": "0.0003504601045135970310706500596784757073365312862733844665",
+          "amplitudes": [
+            {
+              "nonlin_amplitude": "0.00001",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.00003247595264191644925363961890323510688017759850894463684",
+              "contraction_upper": "0.01713583835513323140653155514186563660693930598811768512",
+              "gronwall_argument_upper": "0.001430809015640638106481378205470808937244548142076881504",
+              "C23_upper": "4.015579660106986975370850909466377867525905032900836669",
+              "total_absorption_upper": "0.02502193598463788077898211831435413475345673332985713863",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.0001",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.0003247595264191644925363961890323510688017759850894463684",
+              "contraction_upper": "0.1713583835513323140653155514186563660693930598811768512",
+              "gronwall_argument_upper": "0.01430809015640638106481378205470808937244548142076881504",
+              "C23_upper": "4.157831959798816591513895626426630563199224737471939693",
+              "total_absorption_upper": "0.2590834049851612117549091962169311615126180298039973131",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.001",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.003247595264191644925363961890323510688017759850894463684",
+              "contraction_upper": "1.713583835513323140653155514186563660693930598811768512",
+              "gronwall_argument_upper": "0.1430809015640638106481378205470808937244548142076881504",
+              "C23_upper": "4.731101751814634498611710797452478788475672753376383305",
+              "total_absorption_upper": "2.948050722210299492089269687405329291101591967653914889",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 40,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.01",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.03247595264191644925363961890323510688017759850894463684",
+              "contraction_upper": "17.13583835513323140653155514186563660693930598811768512",
+              "gronwall_argument_upper": "1.430809015640638106481378205470808937244548142076881504",
+              "C23_upper": "8042.648254139371976258088295601565178041572064957192533",
+              "total_absorption_upper": "50115.46197459155315109565224611062201760842558907526978",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 286,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            }
+          ]
+        },
+        {
+          "example": 2,
+          "lipschitz_upper": "1",
+          "certified_amplitude_threshold": "0.0002276305151412933284489247735913469705693046307715121658",
+          "amplitudes": [
+            {
+              "nonlin_amplitude": "0.00001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.00005000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "0.02638234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "0.002202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "4.024005015886542837314597277802098580131625045550638165",
+              "total_absorption_upper": "0.03860461994072380263833400896572402166003877413057682377",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.0001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.0005000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "0.2638234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "0.02202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "4.244916563202255750172262587626141370006611492187131105",
+              "total_absorption_upper": "0.4072395286674438343682924560084134978226209963224377272",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.005000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "2.638234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "0.2202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "5.239543142296648593497175916970491838641311202837350917",
+              "total_absorption_upper": "5.026598398183778227177101171147266509235891154886902639",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 45,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.01",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.05000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "26.38234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "2.202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "675880050881615630252654.3261584151443191294942142292853",
+              "total_absorption_upper": "6484110329582528001408005.500339681739187350910197427118",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 824,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            }
+          ]
+        },
+        {
+          "example": 3,
+          "lipschitz_upper": "1",
+          "certified_amplitude_threshold": "0.0002276305151412933284489247735913469705693046307715121658",
+          "amplitudes": [
+            {
+              "nonlin_amplitude": "0.00001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.00005000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "0.02638234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "0.002202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "4.024005015886542837314597277802098580131625045550638165",
+              "total_absorption_upper": "0.03860461994072380263833400896572402166003877413057682377",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.0001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.0005000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "0.2638234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "0.02202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "4.244916563202255750172262587626141370006611492187131105",
+              "total_absorption_upper": "0.4072395286674438343682924560084134978226209963224377272",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.005000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "2.638234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "0.2202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "5.239543142296648593497175916970491838641311202837350917",
+              "total_absorption_upper": "5.026598398183778227177101171147266509235891154886902639",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 45,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.01",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.05000000000000000000000000000000000000000000000000000007",
+              "contraction_upper": "26.38234903233622701866020065811080671995078023692972394",
+              "gronwall_argument_upper": "2.202874587570842324176301243341308183723261978229307064",
+              "C23_upper": "675880050881615630252654.3261584151443191294942142292853",
+              "total_absorption_upper": "6484110329582528001408005.500339681739187350910197427118",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 824,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "alpha": "0.8",
+      "C1": 1,
+      "C2_gamma_interval": [
+        "4.589295601878659690446911997010314733046335292108922356",
+        "4.592392518493924888677666615911938328687971377183195141"
+      ],
+      "gamma_alpha_interval": [
+        "1.162660380662743231867365261466872447705666466831960225",
+        "1.165801872393439011250088320771451282563012691463956048"
+      ],
+      "C3_upper": "1.154399946202035676514267175412142096529821387965520039",
+      "C5_upper": "1.741101126592248278272540034959492197958250848696006098",
+      "C7": 1,
+      "C10_finite_sum_lower": "0.01559328218904396882178406628775156524644583186195024950",
+      "C10_certificate_used": "0.01559",
+      "C17_upper": "111.6806367281750018135048130185690954431206445603595959",
+      "C20_upper": "128.9241210308143117669808085554970244554539404049028505",
+      "C21_upper": "1418.165331338957429436788894110467269009993344453931357",
+      "C22": 4,
+      "all_scalar_G_lipschitz_1_amplitude_threshold": "0.0003381631796048059849506994849937038805087752280087443067",
+      "examples": [
+        {
+          "example": 1,
+          "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+          "certified_amplitude_threshold": "0.0005206362740662786681824119097965891667101345774426590648",
+          "amplitudes": [
+            {
+              "nonlin_amplitude": "0.00001",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.000008118988160479112313409904725808776720044399627236159214",
+              "contraction_upper": "0.01151406753474293278903685645202238003557064400266005820",
+              "gronwall_argument_upper": "0.0009762270175176595949502072552388396463035680406364261623",
+              "C23_upper": "4.010625013073499925402146846872854824598144149688394941",
+              "total_absorption_upper": "0.01679222082074819486311562002669949702482227251501837011",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.0001",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.00008118988160479112313409904725808776720044399627236159214",
+              "contraction_upper": "0.1151406753474293278903685645202238003557064400266005820",
+              "gronwall_argument_upper": "0.009762270175176595949502072552388396463035680406364261623",
+              "C23_upper": "4.107192852069511271013914711171409913898093666385471129",
+              "total_absorption_upper": "0.1719654395525156097364677586359417551918068163104684940",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.001",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.0008118988160479112313409904725808776720044399627236159214",
+              "contraction_upper": "1.151406753474293278903685645202238003557064400266005820",
+              "gronwall_argument_upper": "0.09762270175176595949502072552388396463035680406364261623",
+              "C23_upper": "5.176297394591162008301030742247832935748184478953654397",
+              "total_absorption_upper": "2.167281373863146427031307710189343318191467424817141643",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.01",
+              "lipschitz_upper": "0.6495190528383289850727923780647021376035519701788927364",
+              "K_alpha_upper": "0.008118988160479112313409904725808776720044399627236159214",
+              "contraction_upper": "11.51406753474293278903685645202238003557064400266005820",
+              "gronwall_argument_upper": "0.9762270175176595949502072552388396463035680406364261623",
+              "C23_upper": "12.78585073198960314982354493059269048631380742112202301",
+              "total_absorption_upper": "53.53350866082569185361941272556293071509160458142916737",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 40,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            }
+          ]
+        },
+        {
+          "example": 2,
+          "lipschitz_upper": "1",
+          "certified_amplitude_threshold": "0.0003381631796048059849506994849937038805087752280087443067",
+          "amplitudes": [
+            {
+              "nonlin_amplitude": "0.00001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.00001250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "0.01772706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "0.001502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "4.016366907821764820426625447667743519936841109076292021",
+              "total_absorption_upper": "0.02589032866640853181052150314994795454796910970078125483",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.0001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.0001250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "0.1772706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "0.01502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "4.165916813019002639245650610158032932619384386687613357",
+              "total_absorption_upper": "0.2685435817029830655165501249237641537947605052255728376",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.001250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "1.772706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "0.1502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "4.714467237403448426824912274983098975497827659126874005",
+              "total_absorption_upper": "3.039042723554054870329006109515235666619722798783922284",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 25,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.01",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.01250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "17.72706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "1.502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "26.09679554315767121256518352833864109268132087664509828",
+              "total_absorption_upper": "168.2253213561237559736493095386515188140372762871920890",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 47,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            }
+          ]
+        },
+        {
+          "example": 3,
+          "lipschitz_upper": "1",
+          "certified_amplitude_threshold": "0.0003381631796048059849506994849937038805087752280087443067",
+          "amplitudes": [
+            {
+              "nonlin_amplitude": "0.00001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.00001250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "0.01772706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "0.001502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "4.016366907821764820426625447667743519936841109076292021",
+              "total_absorption_upper": "0.02589032866640853181052150314994795454796910970078125483",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.0001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.0001250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "0.1772706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "0.01502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "4.165916813019002639245650610158032932619384386687613357",
+              "total_absorption_upper": "0.2685435817029830655165501249237641537947605052255728376",
+              "gronwall_factor_bound_method": "elementary_geometric_upper",
+              "positive_series_terms": 0,
+              "sufficient_conditions_certified": true,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.001",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.001250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "1.772706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "0.1502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "4.714467237403448426824912274983098975497827659126874005",
+              "total_absorption_upper": "3.039042723554054870329006109515235666619722798783922284",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 25,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            },
+            {
+              "nonlin_amplitude": "0.01",
+              "lipschitz_upper": "1",
+              "K_alpha_upper": "0.01250000000000000000000000000000000000000000000000000003",
+              "contraction_upper": "17.72706664173696786795986117638084086262491680567414202",
+              "gronwall_argument_upper": "1.502999816944016730469881546838503367589443128256632862",
+              "C23_upper": "26.09679554315767121256518352833864109268132087664509828",
+              "total_absorption_upper": "168.2253213561237559736493095386515188140372762871920890",
+              "gronwall_factor_bound_method": "five_positive_residue_class_series_with_geometric_tails",
+              "positive_series_terms": 47,
+              "sufficient_conditions_certified": false,
+              "interpretation": "An upper bound >=1 is failure to certify, not proof of nonexistence or divergence."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_conditions": {
+    "example_51": {
+      "spectral_regularity": "Finite sine sum; all p>0.",
+      "common_H4_norm_exact_formula": "sqrt(pi*(0.55^2*2^8+0.18^2*3^8))",
+      "common_H4_norm_diagnostic": 30.184654903784452,
+      "prescribed_p": 4,
+      "prescribed_E": 30.184654903784452,
+      "prescribed_E_expression": "sqrt(pi*(0.55^2*2^8+0.18^2*3^8))",
+      "conservative_rounded_bound": 31,
+      "rule": "mu=eta=(delta/E)^(2/3)",
+      "rate_exponent": "2/3"
+    },
+    "example_52": {
+      "spectral_regularity": "p<3/2, not p>=3/2; slope jumps yield n^-2 sine coefficients.",
+      "common_H1_norm_exact_formula": "0.45*sqrt(pi)",
+      "common_H1_norm_diagnostic": 0.7976042329074822,
+      "prescribed_p": 1,
+      "prescribed_E": 0.7976042329074822,
+      "prescribed_E_expression": "0.45*sqrt(pi)",
+      "conservative_rounded_bound": ".8",
+      "rule": "mu=eta=(delta/E)^(4/3)",
+      "rate_exponent": "1/3"
+    },
+    "example_53": {
+      "source_endpoints": [
+        7.801613399258739e-10,
+        4.087589027268735e-07
+      ],
+      "source_spectral_regularity": "p<1/2 only for the stated continuous Gaussian source, because endpoint traces are nonzero.",
+      "initial_spectral_regularity": "p<5/2 in general: initial value vanishes at endpoints, but its second derivative does not.",
+      "zeroing_endpoint_grid_values": "Changing endpoint samples does not change the continuous L2 function or its sine coefficients, and does not enforce continuous trace compatibility.",
+      "prescribed_p": ".25",
+      "prescribed_E": 5,
+      "BV_source_norm_upper": 2.859614141172155,
+      "BV_initial_norm_upper": 4.085411108733715,
+      "BV_proof": "|w_n|<=sqrt(2/L)*S*L/(pi*n), S=|w(0)|+|w(L)|+TV(w). At p=.25, sum n^-1.5<=3. For f, S<=1.74; for phi, S<=1.5+.75*sqrt(.55*pi). Both H_D^.25 norms are below 5.",
+      "rule": "mu=eta=(delta/5)^(16/9)",
+      "rate_exponent": "1/9",
+      "recommendation": "Retain as a low-regularity illustration, or explicitly alter the continuous profile and rerun. Do not treat finite-grid H4 norm as a continuum source bound."
+    },
+    "practical_rule": "Use absolute delta. The manufactured exact pair supplies an independently prescribed bound E for a theorem-validation test; do not choose p or E by minimizing reconstruction error."
+  },
+  "sources": [
+    {
+      "title": "Boudabsa and Simon 2021, Proposition 4",
+      "url": "https://www.mdpi.com/2227-7390/9/3/217"
+    },
+    {
+      "title": "Mainardi 2020, equations 17-18",
+      "url": "https://www.mdpi.com/1099-4300/22/12/1359"
+    }
+  ],
+  "elapsed_seconds": 6.495548963546753
+}
